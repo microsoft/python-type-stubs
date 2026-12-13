@@ -91,10 +91,10 @@ def check_symmetric(
 ) -> ndarray | spmatrix: ...
 def check_is_fitted(
     estimator: BaseEstimator,
-    attributes: tuple[str, ...] | None | Sequence | list[str] | str = None,
+    attributes: tuple[str, ...] | list[str] | str | None = None,
     *,
     msg: None | str = None,
-    all_or_any: Callable = ...,
+    all_or_any: Callable[[Sequence[bool]], bool] = all,
 ) -> None: ...
 def check_non_negative(X: MatrixLike | ArrayLike, whom: str) -> None: ...
 def check_scalar(
